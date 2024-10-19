@@ -1,9 +1,10 @@
 # Headline
+
 <table width="100%">
   <tbody>
     <tr>
       <!-- Linke Tabelle -->
-      <td valign="top" width="50%">
+      <td valign="top" width="60%">
 		<img src="media/flagEN.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-EN#wiki-wrapper">Installation</a>
@@ -17,7 +18,7 @@
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
       </td>
      <!-- Rechte Tabelle -->
-	<td valign="top" width="50%">
+	<td valign="top" width="60%">
 		<img src="media/flagDE.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-DE#wiki-wrapper">Installation</a>
@@ -33,8 +34,3 @@
 </tr>
 </tbody>
 </table>
-| Month    | Savings |
-| -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
