@@ -3,7 +3,7 @@
   <tbody>
     <tr>
       <!-- Linke Tabelle -->
-      <td valign="top" width="45%">
+      <td valign="top" width="40%">
 		<img src="media/flagEN.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-EN#wiki-wrapper">Installation</a>
@@ -17,7 +17,7 @@
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
       </td>
      <!-- Rechte Tabelle -->
-	<td valign="top" width="55%">
+	<td valign="top" width="60%">
 		<img src="media/flagDE.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-DE#wiki-wrapper">Installation</a>
