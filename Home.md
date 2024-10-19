@@ -1,6 +1,6 @@
 # Headline
 
-<table width="100%">
+<table width="120%">
   <tbody>
     <tr>
       <!-- Linke Tabelle -->
