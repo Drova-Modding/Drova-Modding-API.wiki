@@ -24,7 +24,7 @@
         <a href="Installation-DE#wiki-wrapper">Installation</a>
         <br />&nbsp; &nbsp; 
         <a href="Requirements-DE#wiki-wrapper">Anforderungen</a>
-        <br />
+        <br />&nbsp; &nbsp; 
         <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
         <p><strong>Anwendung und Beispiele</strong><br />&nbsp; &nbsp; 
         <a href="Add-Entry-Options-DE#wiki-wrapper">Neuen Options Menü Eintrag hinzufügen</a>
