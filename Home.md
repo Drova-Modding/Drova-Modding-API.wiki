@@ -1,5 +1,6 @@
 # Headline
-<table>
+<table width="100%">
+  <tbody>
     <tr>
       <!-- Linke Tabelle -->
       <td valign="top" width="50%">
@@ -10,7 +11,7 @@
         <a href="Requirements-EN#wiki-wrapper">Requirements</a>
         <br />&nbsp; &nbsp; 
         <a href="Quickstart-EN#wiki-wrapper">Quickstart</a>
-        <p><strong>[[Applications and Examples|Applications and Examples#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
+        <p><strong>Applications and Examples</strong><br />&nbsp; &nbsp; 
         <a href="Add-Entry-Options-EN#wiki-wrapper">Add new entry in options menu</a>
         <br />&nbsp; &nbsp; 
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
@@ -24,10 +25,11 @@
         <a href="Requirements-DE#wiki-wrapper">Anforderungen</a>
         <br />&nbsp; &nbsp; 
         <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
-        <p><strong>[[Anwendung und Beispiele|Applications and Examples#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
+        <p><strong>Anwendung und Beispiele</strong><br />&nbsp; &nbsp; 
         <a href="Add-Entry-Options-DE#wiki-wrapper">Neuen Options Menü Eintrag hinzufügen</a>
         <br />&nbsp; &nbsp; 
         <a href="Creating-multilingual-mod-DE#wiki-wrapper">Erstellen einer mehrsprachigen Mod</a></p>
       </td>
 </tr>
+</tbody>
 </table>
