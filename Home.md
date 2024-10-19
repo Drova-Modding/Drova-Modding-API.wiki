@@ -29,9 +29,8 @@
         <img src="media/flagDE.png" alt="" height="11px"/>
       </a>
     </td>
-
-    <!-- Rechte Tabelle -->
-    <td width="50%" valign="top">
+<!-- Rechte Tabelle -->
+<td width="50%" valign="top">
       <strong>[[Applications and Examples|Applications and Examples#wiki-wrapper]]</strong><br>
       &nbsp; &nbsp; <a href="Add-Entry-Options-EN#wiki-wrapper">Add new entry in options menu</a>
       <a href="Add-Entry-Options#wiki-wrapper">
@@ -49,5 +48,7 @@
         <img src="media/flagDE.png" alt="" height="11px"/>
       </a>
     </td>
+    
+    
   </tr>
 </table>
