@@ -5,9 +5,7 @@
     <td align="left">
       <strong>[[Home|Home#wiki-wrapper]]</strong><br>
       &nbsp; &nbsp; <a href="Installation-(EN)#wiki-wrapper">Installation</a>
-      <a href="Installation-(EN)#wiki-wrapper">
         <img src="media/flagEN.png" alt="" height="11px"/>
-      </a>
       <a href="Installation-(DE)#wiki-wrapper">
         <img src="media/flagDE.png" alt="" height="11px"/>
       </a>
