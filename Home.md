@@ -1,5 +1,5 @@
 # Headline
-<table width="100%">
+<table>
     <tr>
       <!-- Linke Tabelle -->
       <td valign="top" width="50%">
