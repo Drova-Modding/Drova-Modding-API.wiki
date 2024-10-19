@@ -21,13 +21,13 @@
 		<img src="media/flagDE.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-DE#wiki-wrapper">Installation</a>
-        <br />&nbsp; &nbsp; 
+        &nbsp; &nbsp; 
         <a href="Requirements-DE#wiki-wrapper">Anforderungen</a>
-        <br />&nbsp; &nbsp; 
+        &nbsp; &nbsp; 
         <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
         <p><strong>Anwendung und Beispiele</strong><br />&nbsp; &nbsp; 
         <a href="Add-Entry-Options-DE#wiki-wrapper">Neuen Options Menü Eintrag hinzufügen</a>
-        <br />&nbsp; &nbsp; 
+        &nbsp; &nbsp; 
         <a href="Creating-multilingual-mod-DE#wiki-wrapper">Erstellen einer mehrsprachigen Mod</a></p>
       </td>
 </tr>
