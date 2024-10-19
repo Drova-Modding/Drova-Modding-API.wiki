@@ -4,7 +4,7 @@
     <tr>
       <!-- Linke Tabelle -->
       <td valign="top" width="50%">
-		<img src="media/flagEN.png" alt="" height="11px" />
+	<img src="media/flagEN.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-EN#wiki-wrapper">Installation</a>
         <br />&nbsp; &nbsp; 
