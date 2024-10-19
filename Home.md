@@ -26,7 +26,7 @@
         <br />&nbsp; &nbsp; 
         <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
         <p><strong>Anwendung und Beispiele</strong><br />&nbsp; &nbsp; 
-        <a href="Add-Entry-Options-DE#wiki-wrapper">Options Menü Eintrag hinzufügen</a>
+        <a href="Add-Entry-Options-DE#wiki-wrapper">Options Menü Eintrag erstellen</a>
         <br />&nbsp; &nbsp; 
         <a href="Creating-multilingual-mod-DE#wiki-wrapper">Mehrsprachige Mod erstellen</a></p>
       </td>
