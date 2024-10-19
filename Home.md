@@ -18,7 +18,7 @@
       </td>
      <!-- Rechte Tabelle -->
 	<td valign="top" width="50%">
-		<img src="media/flagDE.png" alt="" height="11px" />
+	<img src="media/flagDE.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-DE#wiki-wrapper">Installation</a>
         <br />&nbsp; &nbsp; 
