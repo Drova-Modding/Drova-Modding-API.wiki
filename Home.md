@@ -4,32 +4,26 @@
     <tr>
       <!-- Linke Tabelle -->
       <td valign="top" width="50%">
-	<img src="media/flagEN.png" alt="" height="11px" />
-        <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
-        <a href="Installation-EN#wiki-wrapper">Installation</a>
-        <br />&nbsp; &nbsp; 
-        <a href="Requirements-EN#wiki-wrapper">Requirements</a>
-        <br />&nbsp; &nbsp; 
-        <a href="Quickstart-EN#wiki-wrapper">Quickstart</a>
-        <p><strong>Applications and Examples</strong><br />&nbsp; &nbsp; 
-        <a href="Add-Entry-Options-EN#wiki-wrapper">Add new entry in options menu</a>
-        <br />&nbsp; &nbsp; 
-        <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
+        <img src="media/flagEN.png" alt="" height="11px" />
+        <p><strong>[[Home|Home#wiki-wrapper]]</strong></p>
+        <p>&nbsp; &nbsp; <a href="Installation-EN#wiki-wrapper">Installation</a></p>
+        <p>&nbsp; &nbsp; <a href="Requirements-EN#wiki-wrapper">Requirements</a></p>
+        <p>&nbsp; &nbsp; <a href="Quickstart-EN#wiki-wrapper">Quickstart</a></p>
+        <p><strong>Applications and Examples</strong></p>
+        <p>&nbsp; &nbsp; <a href="Add-Entry-Options-EN#wiki-wrapper">Add new entry in options menu</a></p>
+        <p>&nbsp; &nbsp; <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a></p>
       </td>
      <!-- Rechte Tabelle -->
-	<td valign="top" width="50%">
-	<img src="media/flagDE.png" alt="" height="11px" />
-        <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
-        <a href="Installation-DE#wiki-wrapper">Installation</a>
-        <br />&nbsp; &nbsp; 
-        <a href="Requirements-DE#wiki-wrapper">Anforderungen</a>
-        <br />&nbsp; &nbsp; 
-        <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
-        <p><strong>Anwendung und Beispiele</strong><br />&nbsp; &nbsp; 
-        <a href="Add-Entry-Options-DE#wiki-wrapper">Options Menü Eintrag erstellen</a>
-        <br />&nbsp; &nbsp; 
-        <a href="Creating-multilingual-mod-DE#wiki-wrapper">Mehrsprachige Mod erstellen</a></p>
+     <td valign="top" width="50%">
+        <img src="media/flagDE.png" alt="" height="11px" />
+        <p><strong>[[Home|Home#wiki-wrapper]]</strong></p>
+        <p>&nbsp; &nbsp; <a href="Installation-DE#wiki-wrapper">Installation</a></p>
+        <p>&nbsp; &nbsp; <a href="Requirements-DE#wiki-wrapper">Anforderungen</a></p>
+        <p>&nbsp; &nbsp; <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
+        <p><strong>Anwendung und Beispiele</strong></p>
+        <p>&nbsp; &nbsp; <a href="Add-Entry-Options-DE#wiki-wrapper">Options Menü Eintrag erstellen</a></p>
+        <p>&nbsp; &nbsp; <a href="Creating-multilingual-mod-DE#wiki-wrapper">Mehrsprachige Mod erstellen</a></p>
       </td>
-</tr>
-</tbody>
+    </tr>
+  </tbody>
 </table>
