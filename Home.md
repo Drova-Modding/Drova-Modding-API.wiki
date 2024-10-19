@@ -1,4 +1,4 @@
-<table style="width: 100%;">
+<table>
 <tbody>
 <tr><!-- Linke Tabelle -->
 <td style="width: 46.795%;" valign="top">
