@@ -2,7 +2,8 @@
 
 <table width="100%">
   <tr>
-    <td align="left">
+    <!-- Linke Tabelle -->
+    <td width="50%" valign="top">
       <strong>[[Home|Home#wiki-wrapper]]</strong><br>
       &nbsp; &nbsp; <a href="Installation-(EN)#wiki-wrapper">Installation</a>
       <a href="Installation-(EN)#wiki-wrapper">
@@ -27,8 +28,10 @@
       <a href="Installation-(DE)#installationsanleitung">
         <img src="media/flagDE.png" alt="" height="11px"/>
       </a>
-	<tr>
-    <td align="left">
+    </td>
+
+    <!-- Rechte Tabelle -->
+    <td width="50%" valign="top">
       <strong>[[Applications and Examples|Applications and Examples#wiki-wrapper]]</strong><br>
       &nbsp; &nbsp; <a href="Add-Entry-Options-EN#wiki-wrapper">Add new entry in options menu</a>
       <a href="Add-Entry-Options#wiki-wrapper">
@@ -45,8 +48,6 @@
       <a href="Get-Set-Lang-DE#wiki-wrapper">
         <img src="media/flagDE.png" alt="" height="11px"/>
       </a>
-    </td>
-  </tr>
     </td>
   </tr>
 </table>
