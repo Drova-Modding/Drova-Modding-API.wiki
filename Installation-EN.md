@@ -484,6 +484,7 @@ And under `</PropertyGroup>`:
   </Target>
 ```
 </details>
+
 > **Tip**: If your .csproj under `</PropertyGroup>` is not empty, add the above code under `<ItemGroup>`. Do not copy `<ItemGroup>` from the example!
 
 ### 3. Write and Compile Your Mod
