@@ -49,7 +49,6 @@ namespace DrovaAPIWikiExample
 With this setup, you will have a basic structure to start developing your MelonLoader mod. Once you have your mod's class set up, you can begin implementing the functionality and features you desire.
 
 For further details and tutorials on mod development with **MelonLoader**, refer to the [official documentation](https://melonwiki.xyz/#/modders/quickstart).
-).
 
 
 
