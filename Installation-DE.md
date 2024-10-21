@@ -34,7 +34,7 @@ MelonLoader ist ein modding-Framework, das für viele Unity-basierte Spiele verw
 - Wähle als Zielplattform **.NET Framework 6.x.x** oder höher aus, um mit MelonLoader kompatibel zu sein.
 
 ### 2. Füge Referenzen hinzu
-- **Schritt 1**: Gehe nun in deinen Projekt Ordner, des gerade erstellten Projektes und öffne deine ModName.csprojekt, füge dann folgendes hinzu und passe die Pfade an (z.b mit Notepad++):
+- **Schritt 1**: Gehe nun in deinen Projekt Ordner, des gerade erstellten Projektes und öffne deine ModName.csproj, füge dann folgendes hinzu und passe die Pfade an (z.b mit Notepad++):
 
 In `<PropertyGroup>` fügst du folgendes hinzu:
 ```csproj
