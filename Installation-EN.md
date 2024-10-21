@@ -1,48 +1,48 @@
-# Setup für MelonLoader-Modding mit Visual Studio 2022
+# Setup for MelonLoader Modding with Visual Studio 2022
 
-In diesem Abschnitt erfährst du, wie du deine Entwicklungsumgebung für das Modding mit **MelonLoader** einrichtest, indem du **Visual Studio 2022** verwendest. Es werden alle Schritte beschrieben, die erforderlich sind, um ein Modding-Projekt zu starten.
+In this section, you will learn how to set up your development environment for modding with **MelonLoader** using **Visual Studio 2022**. All necessary steps to start a modding project are described.
 
-## Voraussetzungen
+## Requirements
 
-### 1. Installiere Visual Studio 2022
+### 1. Install Visual Studio 2022
 
-Visual Studio 2022 ist eine moderne und weit verbreitete IDE, die dir alle Tools bietet, um .NET-Projekte zu entwickeln und MelonLoader-Mods zu erstellen.
+Visual Studio 2022 is a modern and widely used IDE that provides all the tools to develop .NET projects and create MelonLoader mods.
 
-- **Schritt 1**: Lade Visual Studio 2022 von der offiziellen Website herunter: [Download Visual Studio 2022](https://visualstudio.microsoft.com/downloads/)
-- **Schritt 2**: Wähle bei der Installation die folgenden Workloads aus:
+- **Step 1**: Download Visual Studio 2022 from the official website: [Download Visual Studio 2022](https://visualstudio.microsoft.com/downloads/)
+- **Step 2**: During installation, select the following workloads:
   - **.NET Desktop Development**
-  - **Game Development with Unity** (optional, aber hilfreich bei Unity-Spielen)
+  - **Game Development with Unity** (optional but useful for Unity-based games)
 
-> **Hinweis**: Achte darauf, die aktuellste Version zu installieren, um sicherzustellen, dass alle neuen Funktionen und Bugfixes enthalten sind.
+> **Note**: Make sure to install the latest version to ensure all new features and bug fixes are included.
 
-### 2. Installiere MelonLoader
+### 2. Install MelonLoader
 
-MelonLoader ist ein modding-Framework, das für viele Unity-basierte Spiele verwendet wird. Es dient als Basis, um Mods zu laden und auszuführen.
+MelonLoader is a modding framework used for many Unity-based games. It serves as the foundation for loading and running mods.
 
-- **Schritt 1**: Besuche die [MelonLoader-Website](https://melonwiki.xyz/#/?id=melonloader) und lade die neueste Version von MelonLoader herunter.
-- **Schritt 2**: Entpacke die MelonLoader-Dateien in das Installationsverzeichnis von Drova (z. B. `X:\SteamLibrary\steamapps\common\Drova - Forsaken Kin\`).
-- **Schritt 3**: Führe die MelonLoader-Installer `.exe` aus und folge den Anweisungen.
-- **Schritt 4**: Starte danach einmal Drova, damit MelonLoader alle DLL's erstellt, die wir im nächsten Schritt benötigen. Der erste Start dauert länger.
+- **Step 1**: Visit the [MelonLoader website](https://melonwiki.xyz/#/?id=melonloader) and download the latest version of MelonLoader.
+- **Step 2**: Extract the MelonLoader files into Drova's installation directory (e.g., `X:\SteamLibrary\steamapps\common\Drova - Forsaken Kin\`).
+- **Step 3**: Run the MelonLoader installer `.exe` and follow the instructions.
+- **Step 4**: Start Drova once to allow MelonLoader to create all the necessary DLLs, which will be needed in the next step. The first start may take longer.
 
-> **Hinweis**: Stelle sicher, dass du die richtige Version von MelonLoader für dein Spiel verwendest, um Kompatibilitätsprobleme zu vermeiden.
+> **Note**: Ensure you are using the correct version of MelonLoader for your game to avoid compatibility issues.
 
-## Projekt einrichten
+## Setting Up the Project
 
-### 1. Erstelle ein neues Projekt in Visual Studio
+### 1. Create a New Project in Visual Studio
 
-- Öffne Visual Studio 2022 und erstelle ein neues **Class Library**-Projekt. (OHNE .NET Framework dahinter, in Deutsch: Klassenbibliothek)
-- Wähle als Zielplattform **.NET Framework 6.x.x** oder höher aus, um mit MelonLoader kompatibel zu sein.
+- Open Visual Studio 2022 and create a new **Class Library** project (without .NET Framework).
+- Choose **.NET Framework 6.x.x** or higher as the target framework to be compatible with MelonLoader.
 
-### 2. Füge Referenzen hinzu
-- **Schritt 1**: Gehe nun in deinen Projekt Ordner, des gerade erstellten Projektes und öffne deine ModName.csprojekt, füge dann folgendes hinzu und passe die Pfade an (z.b mit Notepad++):
+### 2. Add References
+- **Step 1**: Navigate to your project folder and open your `ModName.csproj` file. Add the following and adjust the paths (e.g., using Notepad++):
 
-In `<PropertyGroup>` fügst du folgendes hinzu:
+In `<PropertyGroup>`, add:
 ```csproj
 <LangVersion>12.0</LangVersion>
 ```
-Und unter `</PropertyGroup>`: 
+And under `</PropertyGroup>`: 
 <details>
-<summary>Klicke hier, um den Code anzuzeigen</summary>
+<summary>Click here to show the code</summary>
 
 ```csproj
 	<ItemGroup>
@@ -482,22 +482,19 @@ Und unter `</PropertyGroup>`:
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
     <Exec Command="xcopy /Y &quot;$(TargetDir)$(TargetName).dll&quot; &quot;F:\SteamLibrary\steamapps\common\Drova - Forsaken Kin\Mods\&quot;&#xD;&#xA;" />
   </Target>
-</Project>
 ```
-</details> 
+</details>
+> **Tip**: If your .csproj under `</PropertyGroup>` is not empty, add the above code under `<ItemGroup>`. Do not copy `<ItemGroup>` from the example!
 
-> **Tipp**: Falls deine csproj unter `</PropertyGroup>` nicht leer sein sollte, füge den oberen Code unter `<ItemGroup>` hinzu. Kopiere dann aber `<ItemGroup>` nicht aus dem Beispiel mit!
+### 3. Write and Compile Your Mod
 
-### 3. Mod schreiben und kompilieren
-
-- Implementiere deine Mod-Logik, indem du von `MelonMod` erbst und die Hauptmethoden wie `OnInitializeMelon()` und `OnUpdate()` überschreibst.
-- Kompiliere dein Projekt und platziere die resultierende `.dll` in den `Mods`-Ordner von Drova (erstellt von MelonLoader).
+- Implement your mod logic by inheriting from MelonMod and overriding the main methods like OnInitializeMelon() and OnUpdate().
+- Compile your project and place the resulting .dll in Drova's Mods folder (created by MelonLoader).
 
 ---
 
-## Zusammenfassung
+## Summary
 
-Das Einrichten von Visual Studio 2022 und MelonLoader ermöglicht es dir, Mods für Unity-basierte Spiele zu erstellen. Nachdem du die IDE und MelonLoader installiert hast, kannst du direkt loslegen und dein Modding-Projekt entwickeln.
+Setting up Visual Studio 2022 and MelonLoader allows you to create mods for Unity-based games. After installing the IDE and MelonLoader, you can directly start developing your modding project.
 
-Für weitere Details und Tutorials zur Mod-Entwicklung mit MelonLoader, siehe die [offizielle Dokumentation](https://melonwiki.xyz/).
-
+For more details and tutorials on developing mods with MelonLoader, see the [official documentation](https://melonwiki.xyz/).
