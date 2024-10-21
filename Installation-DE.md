@@ -482,7 +482,6 @@ Und unter `</PropertyGroup>`:
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
     <Exec Command="xcopy /Y &quot;$(TargetDir)$(TargetName).dll&quot; &quot;F:\SteamLibrary\steamapps\common\Drova - Forsaken Kin\Mods\&quot;&#xD;&#xA;" />
   </Target>
-</Project>
 ```
 </details> 
 
