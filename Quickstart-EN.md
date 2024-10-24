@@ -1,6 +1,6 @@
 # Minimal Working Environment for a Drova Mod with MelonLoader
 
-Before proceeding with this setup, please ensure you have completed the **installation** steps outlined in the previous section. 
+Before proceeding with this setup, please ensure you have completed the [[installation|Installation-EN#wiki-wrapper]] steps outlined in the previous section. 
 
 To get started with **MelonLoader** and establish a minimal working environment for your mod, follow these steps. This template will guide you through creating the basic structure necessary to begin developing your own mod for **Drova** using the **Drova Modding API**.
 
