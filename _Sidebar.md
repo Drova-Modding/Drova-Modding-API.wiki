@@ -9,7 +9,7 @@
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
 <p></p>
 <img src="media/flagDE.png" alt="" height="11px" />
-        <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
+        <p><strong>[[Home|Home-DE#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-DE#wiki-wrapper">Installation</a>
         <br />&nbsp; &nbsp; 
         <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
