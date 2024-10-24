@@ -21,7 +21,7 @@ This wiki provides comprehensive documentation on how to use the **Drova Modding
      <!-- Right Table -->
 	<td valign="top" width="50%">
 		<img src="media/flagDE.png" alt="" height="11px" />
-        <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
+        <p><strong>[[Home|Home-DE#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
         <a href="Installation-DE#wiki-wrapper">Installation</a>
         <br />&nbsp; &nbsp; 
         <a href="Quickstart-DE#wiki-wrapper">Schnellstart</a></p>
