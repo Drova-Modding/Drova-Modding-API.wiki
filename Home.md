@@ -1,8 +1,11 @@
-# Headline
+# Drova Modding API and General Modding Guide
+
+This wiki provides comprehensive documentation on how to use the **Drova Modding API** and create general mods for the game. It covers everything from installation and setup to advanced modding techniques, including multilingual support and adding new entries to the options menu. Whether you're new to modding or looking to expand your skills, this guide will help you get started and develop your own mods for **Drova**.
+
 <table width="100%">
   <tbody>
     <tr>
-      <!-- Linke Tabelle -->
+      <!-- Left Table -->
       <td valign="top" width="50%">
 		<img src="media/flagEN.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
@@ -15,7 +18,7 @@
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
 		<img width="441" height="1">
       </td>
-     <!-- Rechte Tabelle -->
+     <!-- Right Table -->
 	<td valign="top" width="50%">
 		<img src="media/flagDE.png" alt="" height="11px" />
         <p><strong>[[Home|Home#wiki-wrapper]]</strong><br />&nbsp; &nbsp; 
