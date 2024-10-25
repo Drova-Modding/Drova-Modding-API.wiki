@@ -172,8 +172,8 @@ namespace ExampleMod {
             if (!parent) return;
             Dictionary<Test, LocalizedString> pairs = new()
             {
-                { Test.No, new LocalizedString("ExampleMod", "TwitchDropdownItem") },
-                { Test.Yes, new LocalizedString("ExampleMod", "TwitchDropdownItem2") }
+                { Test.No, new LocalizedString("ExampleMod", "ExampleModDropdownItem") },
+                { Test.Yes, new LocalizedString("ExampleMod", "ExampleModDropdownItem2") }
             };
             OptionMenuAccess.Instance.GetBuilder(parent)
                 .CreateTitle(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
