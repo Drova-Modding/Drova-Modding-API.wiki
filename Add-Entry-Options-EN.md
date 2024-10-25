@@ -111,12 +111,11 @@ sixth is float specific and allows you to only set whole numbers
 Here is an example how it could look for a basic mod. It is not required to do it like that, you can also do stuff later on or in different classes as you wish.
 
 ```cs
-using Il2CppInterop.Runtime.Injection;
 using UnityEngine;
 using MelonLoader;
-using TwitchMod.Integration;
 using Drova_Modding_API.Access;
 using Il2Cpp;
+using UnityEngine.UI;
 
 [assembly: MelonInfo(typeof(ExampleMod .Core), "ExampleMod", "1.0.0", "ExampleAuthor", null)]
 [assembly: MelonGame("Just2D", "Drova")]
