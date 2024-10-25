@@ -105,3 +105,96 @@ the third let you either create a float or int, depending on what value you give
 fourth is max value with default to 100
 fifth is defaultValue with default to 0, which is ignored when the user already set a value
 sixth is float specific and allows you to only set whole numbers
+
+# Full Example
+
+```cs
+using Il2CppInterop.Runtime.Injection;
+using UnityEngine;
+using MelonLoader;
+using TwitchMod.Integration;
+using Drova_Modding_API.Access;
+using Il2Cpp;
+
+[assembly: MelonInfo(typeof(ExampleMod .Core), "ExampleMod", "1.0.0", "ExampleAuthor", null)]
+[assembly: MelonGame("Just2D", "Drova")]
+[assembly: MelonAdditionalDependencies("Drova_Modding_API")]
+
+namespace ExampleMod {
+    public class Core : MelonMod {
+        public const string MainScene = "Scene_MainMenu";
+
+        public override void OnInitializeMelon()
+        {
+             OptionMenuAccess.Instance.OnOptionMenuOpen += BuildPanel;
+        }
+
+        public override void OnSceneWasLoaded(int buildIndex, string sceneName)
+        {
+            if (sceneName == MainScene)
+            {
+                LocalizationAccess.CreateLocalizationEntries(
+                [
+                    new("ExampleMod", "ExampleMod", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModDisclaimer", "Wow Cool!", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModHeader", "Ich bin nen Header", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModSwitch", "Switches", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModSwitch_On", "Ja", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModSwitch_Off", "Nein", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModSliderInt", "Slider mit Int", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModSliderFloat", "Slider mit float", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModSprint", "Sprinten", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModDropdown", "Dropdown", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModDropdownItem", "Ein Item", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                    new("ExampleModDropdownItem2", "Zweites Item", Il2CppCustomFramework.Localization.LocalizationDB.ELanguage.de),
+                ], "ExampleMod");
+            }
+        }
+
+        public override void OnApplicationQuit()
+        {
+            base.OnApplicationQuit();
+            OptionMenuAccess.Instance.OnOptionMenuOpen -= BuildPanel;
+        }
+
+        internal void BuildPanel()
+        {
+            GameObject button = GameObject.Find("GUI_Button_SocialMedia_Twitch/Icon");
+            MelonLogger.Msg("ButtonSprite: " + button);
+            Sprite ExampleSprite = button.GetComponent<Image>().sprite;
+            if (!ExampleSprite ) {
+                MelonLogger.Warning("ExampleSprite: Not Found");
+                return;
+            };
+
+            Transform parent = OptionMenuAccess.Instance.AddPanel(ExampleSprite, "GUI_Button_OptionTab_Example");
+            if (!parent) return;
+            Dictionary<Test, LocalizedString> pairs = new()
+            {
+                { Test.No, new LocalizedString("ExampleMod", "TwitchDropdownItem") },
+                { Test.Yes, new LocalizedString("ExampleMod", "TwitchDropdownItem2") }
+            };
+            OptionMenuAccess.Instance.GetBuilder(parent)
+                .CreateTitle(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
+                .CreateDisclaimer(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModDisclaimer"))
+                .CreateHeader(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModHeader"))
+                .CreateSwitch(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch"), LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch_On"), LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch_Off"), "ExampleModAllow")
+                .CreateSlider(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSliderInt"), "ExampleModSliderInt", 0)
+                .CreateSlider(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSliderFloat"), "ExampleModSliderFloat", 0.0f)
+                .CreateKeyBindingSection(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"), [
+                    new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "ExampleModSprint", KeyCode.LeftShift)
+                    ])
+                .CreateDropdown(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModDropdown"), "ExampleModDropdown", pairs, Test.No)
+                .Build();
+        }
+
+  
+   }
+   public enum Test
+   {
+       No,
+       Yes
+   }
+}
+
+```
