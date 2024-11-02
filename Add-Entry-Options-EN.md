@@ -201,14 +201,6 @@ namespace ExampleMod {
 
         internal void BuildPanel()
         {
-            GameObject button = GameObject.Find("GUI_Button_SocialMedia_Twitch/Icon");
-            MelonLogger.Msg("ButtonSprite: " + button);
-            Sprite ExampleSprite = button.GetComponent<Image>().sprite;
-            if (!ExampleSprite ) {
-                MelonLogger.Warning("ExampleSprite: Not Found");
-                return;
-            };
-
             var builder = OptionMenuAccess.Instance.GetBuilder("ExampleMod");
             if(!builder) return;
             Dictionary<Test, LocalizedString> pairs = new()
