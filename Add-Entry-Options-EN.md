@@ -133,6 +133,20 @@ First argument is the left title,
 second argument is the button displayed text,
 third argument is the action callback for the click event
 
+### Keybinding
+
+![image](https://github.com/user-attachments/assets/1affea4a-bd18-4534-bdd4-e7d4e650e78d)
+
+```cs
+builder
+       .CreateKeyBindingSection([
+                    new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "ExampleModSprint", KeyCode.LeftShift)
+                    ], LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
+```
+
+First is an array of Keybindings you want to have,
+second is optional and would create a `title` object for your keybindings.
+
 # Full Example
 
 Here is an example how it could look for a basic mod. It is not required to do it like that, you can also do stuff later on or in different classes as you wish.
