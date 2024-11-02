@@ -1,11 +1,11 @@
 # First steps
 
-## Creation
+# Creation
 The Option Menu is dynamically created and requires you to register to `OptionMenuAccess.Instance.OnOptionMenuOpen`.
 
 _You should not unregister from the callback, because when you switch into the game, the option menu gets destroyed. But of course, you should unsubscribe from it when the Application closes._
 
-### Your own Panel
+## Your own Panel
 
 In this callback you need to create your Panel with
 ```cs
@@ -21,7 +21,10 @@ if(!panel) return; // Panel already created
 OptionMenuAccess.GetBuilder(parent)
 ```
 
-### Modding Panel
+## Modding Panel
+
+If you don't have that many options or don't want to create a own Panel, you can share your settings in the shared Modding Panel.
+Best Practice is to start with an `Title` to make the user aware of the next Region.
 ```cs
 
 var builder = OptionMenuAccess.Instance.GetBuilder("YourUniqueModId");
@@ -29,9 +32,11 @@ var builder = OptionMenuAccess.Instance.GetBuilder("YourUniqueModId");
 if !(builder) return;
 // Build the options into the modding menu
 ```
+
+## Builder
 This uses the common Builder Pattern
 
-and to create it just call at the end `.Build()`.
+and to create it just call at the end `.Build()`. Optional you can also get the `List<GameObject>` of your created GameObjects sorted after your call order from the `var list = builder.Build()`. 
 
 ### Dropdowns
 ```cs
