@@ -5,6 +5,7 @@ The Option Menu is dynamically created and requires you to register to `OptionMe
 
 _You should not unregister from the callback, because when you switch into the game, the option menu gets destroyed. But of course, you should unsubscribe from it when the Application closes._
 
+### Your own Panel
 
 In this callback you need to create your Panel with
 ```cs
@@ -17,9 +18,17 @@ Now you are able to create the options in the Panel with
 ```cs
 // ...
 if(!panel) return; // Panel already created
-OptionMenuAccess.Instance.GetBuilder(parent)
+OptionMenuAccess.GetBuilder(parent)
 ```
 
+### Modding Panel
+```cs
+
+var builder = OptionMenuAccess.Instance.GetBuilder("YourUniqueModId");
+// The callbacks are pretty uncontrollable and you get null, when your menu already exists
+if !(builder) return;
+// Build the options into the modding menu
+```
 This uses the common Builder Pattern
 
 and to create it just call at the end `.Build()`.
@@ -106,6 +115,19 @@ fourth is max value with default to 100
 fifth is defaultValue with default to 0, which is ignored when the user already set a value
 sixth is float specific and allows you to only set whole numbers
 
+### Buttons
+
+![image](https://github.com/user-attachments/assets/3376f586-0a46-4d51-be21-ef99c03aeee0)
+
+```cs
+builder
+        .CreateButton(LocalizationAccess.GetLocalizedString("TwitchMod", "TwitchButton"), LocalizationAccess.GetLocalizedString("TwitchMod", "TwitchButton"), () => MelonLogger.Msg("Button Pressed"))
+```
+
+First argument is the left title,
+second argument is the button displayed text,
+third argument is the action callback for the click event
+
 # Full Example
 
 Here is an example how it could look for a basic mod. It is not required to do it like that, you can also do stuff later on or in different classes as you wish.
@@ -168,23 +190,23 @@ namespace ExampleMod {
                 return;
             };
 
-            Transform parent = OptionMenuAccess.Instance.AddPanel(ExampleSprite, "GUI_Button_OptionTab_Example");
-            if (!parent) return;
+            var builder = OptionMenuAccess.Instance.GetBuilder("ExampleMod");
+            if(!builder) return;
             Dictionary<Test, LocalizedString> pairs = new()
             {
                 { Test.No, new LocalizedString("ExampleMod", "ExampleModDropdownItem") },
                 { Test.Yes, new LocalizedString("ExampleMod", "ExampleModDropdownItem2") }
             };
-            OptionMenuAccess.Instance.GetBuilder(parent)
+            builder
                 .CreateTitle(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
                 .CreateDisclaimer(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModDisclaimer"))
                 .CreateHeader(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModHeader"))
                 .CreateSwitch(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch"), LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch_On"), LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch_Off"), "ExampleModAllow")
                 .CreateSlider(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSliderInt"), "ExampleModSliderInt", 0)
                 .CreateSlider(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSliderFloat"), "ExampleModSliderFloat", 0.0f)
-                .CreateKeyBindingSection(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"), [
+                .CreateKeyBindingSection([
                     new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "ExampleModSprint", KeyCode.LeftShift)
-                    ])
+                    ], LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
                 .CreateDropdown(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModDropdown"), "ExampleModDropdown", pairs, Test.No)
                 .Build();
         }
