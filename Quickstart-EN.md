@@ -50,6 +50,8 @@ With this setup, you will have a basic structure to start developing your MelonL
 
 For further details and tutorials on mod development with **MelonLoader**, refer to the [official documentation](https://melonwiki.xyz/#/modders/quickstart).
 
+**And be aware you need only one `MelonMod` class as your entrypoint! **
+
 
 
 
