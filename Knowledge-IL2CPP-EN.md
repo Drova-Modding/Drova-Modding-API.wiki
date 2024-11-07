@@ -5,3 +5,9 @@ It means that something did not go well! You may ask what now, but often there i
 - Generics are not allowed on custom MonoBehaviours
 - You can't override virtual Methods
 - You can't inherit abstract classes
+
+# Actions/Delegates
+- Objects which inherits `ValueType` like AsyncHandle from Addressables are not supported
+
+# Async
+- IL2CPP Task types currently missing the `INoficiation` Interface, which means that awaits are not possible. You also can't cast the Awaiter or Task to a System one.
