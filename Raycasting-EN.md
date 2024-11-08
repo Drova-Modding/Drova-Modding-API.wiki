@@ -13,7 +13,7 @@ RaycastUtil.GetSmallObstacleMask();
 RaycastUtil.IsAnyLightLayer(int layer);
 ``` 
 
-# Find a Random Position around the player
+# Find a Random Position around the Player
 
 For that we got a file from Johannes(HanHan), called `Il2CppDrova.Spawners.ActorWorldRasterizerWorldLocator` which checks the obstacles and try to find a position in the min max radius provided. Because IL2CPP does not correctly point to this class method, we can't used it. So we got the source code and have it now on the managed side. Here is an example on how you could use it:
 
