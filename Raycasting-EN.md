@@ -4,11 +4,11 @@ The Raycasting Layers can be found under
 using Il2CppDrova;
 ```
 The class is `RaycastUtil` which provides static access to probably all the layers, inlcuding light, obstacles, player and hit layers.
-There are also convenient methods for obstacles and light masks
-
+There are also convenient methods for obstacles and light masks see here:
 ```cs
 RaycastUtil.GetBigObstacleMask();
 RaycastUtil.GetAllObstacleMask();
-RaycastUtil.GetAllObstacleMask();
-
+RaycastUtil.GetDynamicMask();
+RaycastUtil.GetSmallObstacleMask();
+RaycastUtil.IsAnyLightLayer(int layer);
 ```  
