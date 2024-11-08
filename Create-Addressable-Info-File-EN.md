@@ -2,6 +2,9 @@ A Addressable Information file is useful, to see the `guids` and to which object
 
 To create such a file
 ```cs
+using MelonLoader;
+using Drova_Modding_API.Generation;
+
 namespace ExampleMod
 {
     public class Core : MelonMod
