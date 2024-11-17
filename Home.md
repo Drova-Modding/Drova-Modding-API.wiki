@@ -20,8 +20,12 @@ This wiki provides comprehensive documentation on how to use the **Drova Modding
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
         <br />&nbsp; &nbsp; 
         <a href="Create-Addressable-Info-File-EN#wiki-wrapper">Creating a Addressable information file</a>
-         <br />&nbsp; &nbsp;
+        <br />&nbsp; &nbsp;
         <a href="Raycasting-EN#wiki-wrapper">Raycast Layers</a>
+        <br />&nbsp; &nbsp;
+        <a href="Spawning-Lazy-Actors-EN#wiki-wrapper">Spawn persistent Creatures</a>
+        <br />&nbsp; &nbsp;
+        <a href="World-Event-System-EN#wiki-wrapper">World Event System/Custom Events</a>
         <br />&nbsp; &nbsp;
         <a href="Knowledge-IL2CPP-EN#wiki-wrapper">Knowledge gathered so far in IL2CPP</a>
         </p>
