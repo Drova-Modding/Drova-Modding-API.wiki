@@ -18,7 +18,9 @@ This wiki provides comprehensive documentation on how to use the **Drova Modding
         <a href="Retrive-Your-Options-EN#wiki-wrapper">How to get your options</a>
         <br />&nbsp; &nbsp; 
         <a href="Creating-multilingual-mod-EN#wiki-wrapper">Creating a multilingual mod</a>
-        <br />&nbsp; &nbsp; 
+        <br />&nbsp; &nbsp;
+        <a href="Inputs-Existing-Game-EN#wiki-wrapper">Get Inputs from existing Actions</a>
+        <br />&nbsp; &nbsp;
         <a href="Create-Addressable-Info-File-EN#wiki-wrapper">Creating a Addressable information file</a>
         <br />&nbsp; &nbsp;
         <a href="Raycasting-EN#wiki-wrapper">Raycast Layers</a>
