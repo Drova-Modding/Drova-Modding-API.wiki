@@ -16,4 +16,4 @@ see best here [Unhollower](https://github.com/knah/Il2CppAssemblyUnhollower/), t
 - IL2CPP Task types currently missing the `INoficiation` Interface, which means that awaits are not possible. You also can't cast the Awaiter or Task to a System one.
 
 # Scriptable Objects
-- Scriptable Objects are getting destroyed when the are only exist in the manged space, to counter that `private readonly Il2CppReferenceField<YourScriptableObject> _scriptableObject;` add this to your registered Il2CppType
+- Scriptable Objects are getting destroyed when they are only exist in the manged space, to counter that `private readonly Il2CppReferenceField<YourScriptableObject> _scriptableObject;` add this to your registered Il2CppType
