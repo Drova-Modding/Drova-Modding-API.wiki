@@ -15,7 +15,7 @@ void Somewhere() {
             Position = new Vector3(0, 0, 0),
          };
          // The LazyActor is not fully generated yet, we need to load in the background the EntityInfo and setup some other things, but it will not take 
-         long and mostly you will not need a reference probably.
+         // long and mostly you will not need a reference probably.
          Il2CppDrova.Utilities.LazyLoading.LazyActor createdActor = LazyActorCreator.CreateLazyActorCreature(lazyActorParams);
 }
 ```
