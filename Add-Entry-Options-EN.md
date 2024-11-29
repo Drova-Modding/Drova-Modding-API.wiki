@@ -169,8 +169,10 @@ namespace ExampleMod {
         public override void OnInitializeMelon()
         {
             OptionMenuAccess.Instance.OnOptionMenuOpen += BuildPanel;
+            // Callback for when the InputActions are loaded, if you try to add it before, than your changes will be lost.
             InputActionRegister.OnInputActionsLoaded += () =>
             {
+                // Your actions will be first enabled when the user enters the Game and disabled when he leaves it.
                 var actionToRegister = InputActionRegister.Instance.AddActionToGameplayMap("TestAction");
                 // This means our Action already exist, do here your migrations if you need to and get your reference
                 if(actionToRegister == null)
