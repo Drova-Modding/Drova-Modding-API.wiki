@@ -6,7 +6,7 @@ see best here [Unhollower](https://github.com/knah/Il2CppAssemblyUnhollower/), t
 
 # Don't`s
 - Generics are not allowed on custom MonoBehaviours
-- You can't override virtual Methods
+- You can't override virtual Methods, but you can patch them
 - You can't inherit abstract classes
 
 # Actions/Delegates
