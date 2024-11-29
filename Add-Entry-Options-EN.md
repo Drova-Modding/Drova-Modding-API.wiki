@@ -139,13 +139,11 @@ third argument is the action callback for the click event
 
 ```cs
 builder
-       .CreateKeyBindingSection([
-                    new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "ExampleModSprint", KeyCode.LeftShift)
-                    ], LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
+                .CreateInputActionSection([new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "TestAction")])
 ```
 
-First is an array of Keybindings you want to have,
-second is optional and would create a `title` object for your keybindings.
+The Parameter is an array of Keybindings you want to have.
+The Action needs to be created. If you don't want gamepad support, than don't give your InputAction a Binding for Gamepad, or rename the group name different, if you want to support it, but doesn't want to expose it.
 
 # Full Example
 
@@ -165,10 +163,26 @@ using UnityEngine.UI;
 namespace ExampleMod {
     public class Core : MelonMod {
         public const string MainScene = "Scene_MainMenu";
+        private InputAction testAction;
+
 
         public override void OnInitializeMelon()
         {
-             OptionMenuAccess.Instance.OnOptionMenuOpen += BuildPanel;
+            OptionMenuAccess.Instance.OnOptionMenuOpen += BuildPanel;
+            InputActionRegister.OnInputActionsLoaded += () =>
+            {
+                var actionToRegister = InputActionRegister.Instance.AddActionToGameplayMap("TestAction");
+                // This means our Action already exist, do here your migrations if you need to and get your reference
+                if(actionToRegister == null)
+                {
+                    testAction = InputActionRegister.Instance["TestAction"];
+                    return;
+                }
+                // The groups are very important and tells the Option UI what it is allowed to bind where
+                actionToRegister.AddBinding("<Keyboard>/t", null, null, "Keyboard;Mouse");
+                actionToRegister.AddBinding("<Gamepad>/buttonSouth", null, null, "Gamepad");
+                testAction = actionToRegister;
+            };
         }
 
         public override void OnSceneWasLoaded(int buildIndex, string sceneName)
@@ -215,9 +229,7 @@ namespace ExampleMod {
                 .CreateSwitch(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch"), LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch_On"), LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSwitch_Off"), "ExampleModAllow")
                 .CreateSlider(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSliderInt"), "ExampleModSliderInt", 0)
                 .CreateSlider(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSliderFloat"), "ExampleModSliderFloat", 0.0f)
-                .CreateKeyBindingSection([
-                    new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "ExampleModSprint", KeyCode.LeftShift)
-                    ], LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleMod"))
+                .CreateInputActionSection([new(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModSprint"), "TestAction")])
                 .CreateDropdown(LocalizationAccess.GetLocalizedString("ExampleMod", "ExampleModDropdown"), "ExampleModDropdown", pairs, Test.No)
                 .Build();
         }
