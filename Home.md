@@ -29,6 +29,8 @@ This wiki provides comprehensive documentation on how to use the **Drova Modding
         <br />&nbsp; &nbsp;
         <a href="World-Event-System-EN#wiki-wrapper">World Event System/Custom Events</a>
         <br />&nbsp; &nbsp;
+        <a href="Dialogues-EN#wiki-wrapper">Dialogues overview</a>
+        <br />&nbsp; &nbsp;
         <a href="Knowledge-IL2CPP-EN#wiki-wrapper">Knowledge gathered so far in IL2CPP</a>
         </p>
         <img width="441" height="1">
