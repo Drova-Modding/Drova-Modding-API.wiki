@@ -1,0 +1,2 @@
+## Il2CppDrova.DialogueNew.DS_DialogueActor
+The DialogueActor is for displaying the Portrait via a Sprite/Texture2D from the `EntityInfo`. It holds also the Name of the Actor and some references to the Actor.
