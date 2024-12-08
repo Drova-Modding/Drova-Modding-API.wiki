@@ -7,6 +7,25 @@ Handles typing sounds, how fast chars are written and initializes the text. Can 
 The DialogueActor is for displaying the Portrait via a Sprite/Texture2D from the `EntityInfo`. It holds also the Name of the Actor and some references to the Actor.
 
 # Business Logic
+
 ## Il2CppDrova.ActorIntentBhvr
 Has a Hear and See Radius, so i guess, that is used to force a dialogue with a player.
 
+# Nodes
+
+## DS_Il2CppNodeCanvas.DialogueTrees.DS_StatementNode
+
+A "Say Node", lets an actor speak. Technically its a container to wrap a `Il2CppNodeCanvas.DialogueTrees.DS_Statement`. In here you can adjust the look direction and it has a convenient method to set a new loca path. 
+It also contains the actor which indicates the system who speaks.
+
+### Il2CppNodeCanvas.DialogueTrees.DS_Statement
+
+Contains the localization path, a audio clip and a icon type. 
+Possible icons are 
+```
+ None,
+ Trade,
+ Fight,
+ Quit,
+ Back
+```
