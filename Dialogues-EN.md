@@ -29,3 +29,9 @@ Possible icons are
  Quit,
  Back
 ```
+
+# Gvars
+
+GVars are placeholder content in a dialogue. They can be used to create dynamically dialogues with unknown content at runtime.
+
+- $GVAR:EVars_Player.Name$ Player Name
