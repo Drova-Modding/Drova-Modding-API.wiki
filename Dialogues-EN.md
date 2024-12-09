@@ -34,4 +34,4 @@ Possible icons are
 
 GVars are placeholder content in a dialogue. They can be used to create dynamically dialogues with unknown content at runtime.
 
-- $GVAR:EVars_Player.Name$ Player Name
+- \$GVAR:EVars\_Player.Name\$ Player Name
