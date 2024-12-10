@@ -36,7 +36,7 @@ A multiple choice node, `maxOutConnections` needs to be set to the length of cho
 Choices are a
 
 ### Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode.Choice
-It contains of a [DS_StatementNode](https://github.com/Drova-Modding/Drova-Modding-API/wiki/Dialogues-EN#Il2CppNodeCanvas.DialogueTrees.DS_Statement)
+It contains of a [DS_StatementNode](https://github.com/Drova-Modding/Drova-Modding-API/wiki/Dialogues-EN#ds_il2cppnodecanvasdialoguetreesds_statementnode) and has the property `isEndNode` which should be set to true, if it ends the dialog on this choice (Most likely to end the conversation)
 
 # Gvars
 
