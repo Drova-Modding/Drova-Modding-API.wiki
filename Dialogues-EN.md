@@ -32,7 +32,7 @@ Possible icons are
 
 ## Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode
 
-A multiple choice node, `maxOutConnections` needs to be set to the length of choices.
+A multiple choice node, `choices` field needs to be set.
 Choices are a
 
 ### Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode.Choice
