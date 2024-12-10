@@ -30,6 +30,14 @@ Possible icons are
  Back
 ```
 
+## Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode
+
+A multiple choice node, `maxOutConnections` needs to be set to the length of choices.
+Choices are a
+
+### Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode.Choice
+It contains of a [DS_StatementNode](https://github.com/Drova-Modding/Drova-Modding-API/wiki/Dialogues-EN#Il2CppNodeCanvas.DialogueTrees.DS_Statement)
+
 # Gvars
 
 GVars are placeholder content in a dialogue. They can be used to create dynamically dialogues with unknown content at runtime.
