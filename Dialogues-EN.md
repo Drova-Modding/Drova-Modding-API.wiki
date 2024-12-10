@@ -37,6 +37,7 @@ Choices are a
 
 ### Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode.Choice
 It contains of a [DS_Statement](https://github.com/Drova-Modding/Drova-Modding-API/wiki/Dialogues-EN#il2cppnodecanvasdialoguetreesds_statement) and has the property `isEndNode` which should be set to true, if it ends the dialog on this choice (Most likely to end the conversation)
+The choice is also able to hold one condition, which is a Task (TODO)
 
 # Gvars
 
