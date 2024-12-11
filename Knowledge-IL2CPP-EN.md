@@ -17,3 +17,6 @@ see best here [Unhollower](https://github.com/knah/Il2CppAssemblyUnhollower/), t
 
 # Scriptable Objects
 - Scriptable Objects are getting destroyed when they are only exist in the manged space, to counter that `private readonly Il2CppReferenceField<YourScriptableObject> _scriptableObject;` add this to your registered Il2CppType
+
+# Components
+- Some Components even when they seem available aren't. Like the `LineRenderer`
