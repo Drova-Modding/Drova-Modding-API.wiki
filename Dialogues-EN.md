@@ -44,3 +44,8 @@ The choice is also able to hold one condition, which is a Task (TODO)
 GVars are placeholder content in a dialogue. They can be used to create dynamically dialogues with unknown content at runtime.
 
 - `$GVAR:EVars_Player.Name$` Player Name
+
+
+# Existing NPC Dialogues
+
+Editing a NPC Dialogue at runtime make it persist for the entire playtrough. A playtrough is in this case as long as the game stays open. As soon as you closes the game, the changes on the Dialogue are lost.
