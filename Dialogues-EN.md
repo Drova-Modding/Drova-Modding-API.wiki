@@ -32,7 +32,7 @@ Possible icons are
 
 ## Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode
 
-A multiple choice node, `choices` field needs to be set.
+A multiple choice node, `choices` field needs to be set. The index of connections is identified by the choice index. 
 Choices are a
 
 ### Il2CppNodeCanvas.DialogueTrees.DS_MultipleChoiceNode.Choice
@@ -45,6 +45,9 @@ GVars are placeholder content in a dialogue. They can be used to create dynamica
 
 - `$GVAR:EVars_Player.Name$` Player Name
 
+# Connections
+
+Connections are a invisible line which ties nodes together to make a speak flow in one direction, which can than branch trough Multiple Choice Nodes.
 
 # Existing NPC Dialogues
 
