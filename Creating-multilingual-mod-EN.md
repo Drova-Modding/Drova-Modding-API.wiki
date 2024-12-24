@@ -31,6 +31,10 @@ Followed than by "Localization" and afterwards you need to use the language shor
 ![image](https://github.com/user-attachments/assets/84d02d6c-9f07-405a-8b70-aba80aad57fe)
 Those will be automatically registered as soon as the main menu is loaded
 
+The files need to look like this:
+![image](https://github.com/user-attachments/assets/100c6a01-ef4b-475e-a354-cd790e8bde01)
+Important is to also add "_de" to the filenames, when you are in the "de" localization folder. The same principle is also important for "_en" in the "en" localization folder
+
 
 And you can access at runtime with 
 ```cs
