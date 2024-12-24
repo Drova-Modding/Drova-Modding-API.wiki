@@ -2,6 +2,8 @@
 Later it will be possible to register it ahead of time and with jsons or your own custom .loc files.
 
 # Register your translations
+
+## Trough code 
 To register your translations you need to override `OnSceneWasLoaded` in your Core class of the `MelonMod`.
 When the main menu was loaded, we can register our languages into their system and are able to request our translation.
 
@@ -19,8 +21,18 @@ public override void OnSceneWasLoaded(int buildIndex, string sceneName)
         ], "ExmapleMod");
     }
 }
+
+## Trough Folder
+
+For that you need to create a file structure under the folder "Modding_API" 
+![image](https://github.com/user-attachments/assets/8e8ad02d-29e4-44ac-884d-ada1b991908f)
+Followed than by "Localization" and afterwards you need to use the language short names, such as "de" and "en"
+![image](https://github.com/user-attachments/assets/84d02d6c-9f07-405a-8b70-aba80aad57fe)
+Those will be automatically registered as soon as the main menu is loaded
+
 ```
 And you can access at runtime with 
 ```cs
 string yourTranslationInTheCurrentLanguage = LocalizationAccess.GetLocalizedString("ExampleMod", "Hello").GetLocalizedString(null);
 ```
+
