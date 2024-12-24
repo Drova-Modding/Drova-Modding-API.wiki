@@ -21,6 +21,7 @@ public override void OnSceneWasLoaded(int buildIndex, string sceneName)
         ], "ExmapleMod");
     }
 }
+```
 
 ## Trough Folder
 
@@ -30,7 +31,7 @@ Followed than by "Localization" and afterwards you need to use the language shor
 ![image](https://github.com/user-attachments/assets/84d02d6c-9f07-405a-8b70-aba80aad57fe)
 Those will be automatically registered as soon as the main menu is loaded
 
-```
+
 And you can access at runtime with 
 ```cs
 string yourTranslationInTheCurrentLanguage = LocalizationAccess.GetLocalizedString("ExampleMod", "Hello").GetLocalizedString(null);
