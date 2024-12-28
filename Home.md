@@ -34,6 +34,8 @@ This wiki provides comprehensive documentation on how to use the **Drova Modding
         <a href="GVars-EN#wiki-wrapper">GVars overview</a>
         <br />&nbsp; &nbsp;
         <a href="Knowledge-IL2CPP-EN#wiki-wrapper">Knowledge gathered so far in IL2CPP</a>
+        <br />&nbsp; &nbsp;
+        <a href="Knowledge-NPC-EN#wiki-wrapper">Informations over NPCs</a>
         </p>
         <img width="441" height="1">
       </td>
