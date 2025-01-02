@@ -499,3 +499,5 @@ And under `</PropertyGroup>`:
 Setting up Visual Studio 2022 and MelonLoader allows you to create mods for Unity-based games. After installing the IDE and MelonLoader, you can directly start developing your modding project.
 
 For more details and tutorials on developing mods with MelonLoader, see the [official documentation](https://melonwiki.xyz/).
+
+For Steamdeck lock here: [Steamdeck installation](https://www.reddit.com/r/gangbeasts/comments/1fcd7ya/installing_melonloader_on_steam_deck/)
