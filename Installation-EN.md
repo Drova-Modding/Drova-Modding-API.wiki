@@ -15,6 +15,9 @@ Visual Studio 2022 is a modern and widely used IDE that provides all the tools t
 
 > **Note**: Make sure to install the latest version to ensure all new features and bug fixes are included.
 
+- Optional:
+  [VS Template for Melon Loader](https://github.com/TrevTV/MelonLoader.VSWizard/releases) for almost automatic setup
+
 ### 2. Install MelonLoader
 
 MelonLoader is a modding framework used for many Unity-based games. It serves as the foundation for loading and running mods.
